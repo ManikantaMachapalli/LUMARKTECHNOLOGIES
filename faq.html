@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071426">
+  <meta name="description" content="Answers to common questions about LUMARK Software Solutions & Technologies, our digital services, project process and support.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="FAQs | LUMARK Software Solutions & Technologies">
+  <meta property="og:description" content="Learn about LUMARK services, project enquiries, delivery process and support.">
+  <meta property="og:image" content="social-preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>FAQs | LUMARK Software Solutions & Technologies</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#071426;--panel:#0d2036;--line:#1d3b55;--text:#f5f8fc;--muted:#aab7c8;--teal:#00d6c9;--max:1160px}
+    *{margin:0;padding:0;box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{font-family:"DM Sans",Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+    a{color:inherit}
+    .skip{position:absolute;left:-9999px;top:10px;background:var(--teal);color:var(--bg);padding:10px 14px;border-radius:6px;z-index:1000}
+    .skip:focus{left:10px}
+    header{position:sticky;top:0;z-index:100;background:rgba(7,20,38,.95);backdrop-filter:blur(14px);border-bottom:1px solid rgba(29,59,85,.8)}
+    .nav-wrap{max-width:var(--max);margin:auto;padding:15px 22px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{text-decoration:none;font-family:Manrope,sans-serif;font-size:23px;font-weight:800;letter-spacing:1.5px;white-space:nowrap}
+    .brand span{color:var(--teal)}
+    .nav-links{display:flex;align-items:center;gap:23px}
+    .nav-links a{text-decoration:none;color:#dce6f1;font-size:13px;font-weight:600;transition:color .2s}
+    .nav-links a:hover,.nav-links a[aria-current=page]{color:var(--teal)}
+    .nav-cta{padding:10px 16px;border-radius:7px;background:var(--teal);color:var(--bg)!important}
+    .menu-btn{display:none;background:none;border:1px solid var(--line);color:white;border-radius:7px;padding:8px 11px;font-size:20px;cursor:pointer}
+    .hero{text-align:center;padding:92px 22px 75px;background:radial-gradient(ellipse at 50% 0%,#12415b 0%,#0a2138 38%,var(--bg) 76%)}
+    .hero-inner{max-width:800px;margin:auto}
+    .eyebrow{color:var(--teal);font-size:12px;font-weight:800;letter-spacing:3px;text-transform:uppercase}
+    h1,h2,h3{font-family:Manrope,"DM Sans",sans-serif;line-height:1.2}
+    .hero h1{font-size:clamp(36px,6vw,58px);margin:16px 0}
+    .accent{color:var(--teal)}
+    .hero p{color:var(--muted);font-size:16px;max-width:650px;margin:auto}
+    .wrap{max-width:900px;margin:auto;padding:70px 22px}
+    .section-head{text-align:center;margin-bottom:35px}
+    .section-head h2{font-size:clamp(26px,4vw,36px);margin:12px 0}
+    .section-head p{color:var(--muted)}
+    .faq-list{display:grid;gap:13px}
+    .faq{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:border-color .2s}
+    .faq:hover,.faq[ data-open="true"]{border-color:#2b6872}
+    .question{width:100%;padding:21px 22px;background:transparent;color:var(--text);border:0;text-align:left;font:700 15px "DM Sans",sans-serif;display:flex;align-items:center;justify-content:space-between;gap:18px;cursor:pointer}
+    .question:hover{color:var(--teal)}
+    .question:focus-visible,.menu-btn:focus-visible,.btn:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+    .symbol{flex:0 0 28px;width:28px;height:28px;display:grid;place-items:center;border-radius:50%;background:rgba(0,214,201,.1);color:var(--teal);font-size:20px}
+    .answer{padding:0 22px 21px;color:var(--muted);font-size:14px}
+    .answer[hidden]{display:none}
+    .answer p+p{margin-top:9px}
+    .answer a{color:var(--teal);text-decoration:none}
+    .answer a:hover{text-decoration:underline}
+    .cta{text-align:center;padding:75px 22px;background:radial-gradient(ellipse at top,#12415b,#071426 75%)}
+    .cta h2{font-size:clamp(27px,4vw,38px);margin:12px 0}
+    .cta p{color:var(--muted);margin:0 auto 24px;max-width:640px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:800;font-size:14px;padding:13px 22px;border-radius:7px;background:var(--teal);color:var(--bg);transition:transform .2s}
+    .btn:hover{transform:translateY(-2px)}
+    footer{border-top:1px solid var(--line);background:#06111f}
+    .footer-wrap{max-width:var(--max);margin:auto;padding:45px 22px 22px}
+    .footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:35px;padding-bottom:30px}
+    .footer-brand p{color:var(--muted);font-size:13px;max-width:360px;margin-top:12px}
+    .footer-col h3{font-size:14px;margin-bottom:13px}
+    .footer-col a,.footer-col p{display:block;color:var(--muted);text-decoration:none;font-size:13px;margin:7px 0}
+    .footer-col a:hover{color:var(--teal)}
+    .legal{border-top:1px solid var(--line);padding-top:18px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;color:#8192a7;font-size:12px}
+    .legal-links{display:flex;gap:16px;flex-wrap:wrap}
+    .legal-links a{color:#aab7c8;text-decoration:none}
+    .legal-links a:hover{color:var(--teal)}
+    @media(max-width:950px){.nav-links{gap:13px}.nav-links a{font-size:12px}}
+    @media(max-width:760px){.nav-wrap{flex-wrap:wrap}.menu-btn{display:block}.nav-links{display:none;order:3;width:100%;flex-direction:column;align-items:stretch;gap:0;padding:8px 0 4px}.nav-links.open{display:flex}.nav-links a{padding:11px 5px;border-top:1px solid rgba(29,59,85,.55);font-size:14px}.nav-cta{margin-top:7px;text-align:center}.hero{padding:70px 20px 58px}.wrap{padding:58px 20px}.footer-grid{grid-template-columns:1fr 1fr}.footer-brand{grid-column:1/-1}}
+    @media(max-width:560px){.question{padding:18px;font-size:14px}.answer{padding:0 18px 18px}.footer-grid{grid-template-columns:1fr}.footer-brand{grid-column:auto}.legal{flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main-content">Skip to main content</a>
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="index.html" aria-label="LUMARK home">LUMARK<span>.</span></a>
+      <button class="menu-btn" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation">☰</button>
+      <nav class="nav-links" id="primary-navigation" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="index.html#industries">Industries</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="faq.html" aria-current="page">FAQ</a>
+        <a href="contact.html" class="nav-cta">Let's Talk</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="eyebrow">Helpful information</div>
+      <h1>Frequently Asked <span class="accent">Questions.</span></h1>
+      <p>Find clear answers about our services, project enquiries, working process and support. If you need more information, our team is ready to hear from you.</p>
+    </div>
+  </section>
+
+  <main id="main-content" class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">LUMARK support</div>
+      <h2>Questions? <span class="accent">Start here.</span></h2>
+      <p>Select a question to view its answer.</p>
+    </div>
+
+    <div class="faq-list">
+      <section class="faq">
+        <h3><button class="question" type="button" aria-expanded="false" aria-controls="answer-1" id="question-1"><span>What services does LUMARK provide?</span><span class="symbol" aria-hidden="true">+</span></button></h3>
+        <div class="answer" id="answer-1" role="region" aria-labelledby="question-1" hidden><p>We work across website development, mobile application development, software solutions, digital marketing, logo and graphic design, and business digital solutions. Visit our <a href="services.html">Services page</a> for an overview.</p></div>
+      </section>
+
+      <section class="faq">
+        <h3><button class="question" type="button" aria-expanded="false" aria-controls="answer-2" id="question-2"><span>Where is LUMARK located?</span><span class="symbol" aria-hidden="true">+</span></button></h3>
+        <div class="answer" id="answer-2" role="region" aria-labelledby="question-2" hidden><p>LUMARK SOFTWARE SOLUTIONS & TECHNOLOGIES is based in Pileru, Andhra Pradesh, India.</p></div>
+      </section>
+
+      <section class="faq">
+        <h3><button class="question" type="button" aria-expanded="false" aria-controls="answer-3" id="question-3"><span>Do you work with small businesses and startups?</span><span class="symbol" aria-hidden="true">+</span></button></h3>
+        <div class="answer" id="answer-3" role="region" aria-labelledby="question-3" hidden><p>Yes. We welcome enquiries from startups, small businesses, entrepreneurs and established organizations. We discuss each requirement to understand the most suitable scope of work.</p></div>
+      </section>
+
+      <section class="faq">
+        <h3><button class="question" type="button" aria-expanded="false" aria-controls="answer-4" id="question-4"><span>How can I start a project with LUMARK?</span><span class="symbol" aria-hidden="true">+</span></button></h3>
+        <div class="answer" id="answer-4" role="region" aria-labelledby="question-4" hidden><p>Use our <a href="contact.html">contact form</a> or WhatsApp to share your idea, business requirements and preferred contact details. We can then discuss the scope, deliverables and next steps.</p></div>
+      </section>
+
+      <section class="faq">
+        <h3><button class="question" type="button" aria-expanded="false" aria-controls="answer-5" id="question-5"><span>Can I request a customized solution?</span><span class="symbol" aria-hidden="true">+</span></button></h3>
+        <div class="answer" id="answer-5" role="region" aria-labelledby="question-5" hidden><p>Yes. Share your specific business challenge or feature requirements. We will review the details and discuss a suitable approach based on the project scope.</p></div>
+      </section>
+
+      <section class="faq">
+        <h3><button class="question" type="button" aria-expanded="false" aria-controls="answer-6" id="question-6"><span>How can I contact LUMARK?</span><span class="symbol" aria-hidden="true">+</span></button></h3>
+        <div class="answer" id="answer-6" role="region" aria-labelledby="question-6" hidden><p>Call us at <a href="tel:+918328430736">+91 83284 30736</a>, message us on <a href="https://wa.me/918328430736" target="_blank" rel="noopener noreferrer">WhatsApp</a>, or send an enquiry through our <a href="contact.html">Contact page</a>.</p></div>
+      </section>
+
+      <section class="faq">
+        <h3><button class="question" type="button" aria-expanded="false" aria-controls="answer-7" id="question-7"><span>Do you provide support after project delivery?</span><span class="symbol" aria-hidden="true">+</span></button></h3>
+        <div class="answer" id="answer-7" role="region" aria-labelledby="question-7" hidden><p>Post-delivery support and maintenance can be discussed and agreed as part of the project scope. The specific support arrangements will depend on the solution and requirements.</p></div>
+      </section>
+
+      <section class="faq">
+        <h3><button class="question" type="button" aria-expanded="false" aria-controls="answer-8" id="question-8"><span>Can clients from other cities work with LUMARK?</span><span class="symbol" aria-hidden="true">+</span></button></h3>
+        <div class="answer" id="answer-8" role="region" aria-labelledby="question-8" hidden><p>Yes. You can contact us remotely from other cities and locations. Communication, project reviews and delivery arrangements can be discussed during the initial consultation.</p></div>
+      </section>
+
+      <section class="faq">
+        <h3><button class="question" type="button" aria-expanded="false" aria-controls="answer-9" id="question-9"><span>What information should I provide when requesting a project?</span><span class="symbol" aria-hidden="true">+</span></button></h3>
+        <div class="answer" id="answer-9" role="region" aria-labelledby="question-9" hidden><p>Briefly explain your business, what you want to build or improve, the main features you need and how we can contact you. If you have reference websites, designs or documents, mention those too.</p></div>
+      </section>
+
+      <section class="faq">
+        <h3><button class="question" type="button" aria-expanded="false" aria-controls="answer-10" id="question-10"><span>How do you manage project scope and delivery?</span><span class="symbol" aria-hidden="true">+</span></button></h3>
+        <div class="answer" id="answer-10" role="region" aria-labelledby="question-10" hidden><p>We first understand the requirement, then discuss the proposed scope, deliverables and milestones before work proceeds. Any changes can be reviewed and agreed during the project.</p></div>
+      </section>
+    </div>
+  </main>
+
+  <section class="cta">
+    <div class="eyebrow">Need a little more help?</div>
+    <h2>Still Have <span class="accent">Questions?</span></h2>
+    <p>Tell us what you need. We will be happy to understand your requirements and guide you on the next step.</p>
+    <a href="contact.html" class="btn">Contact LUMARK</a>
+  </section>
+
+  <footer>
+    <div class="footer-wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">LUMARK<span>.</span></a>
+          <p>LUMARK SOFTWARE SOLUTIONS & TECHNOLOGIES builds practical digital solutions for businesses, organizations and growing brands.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">Our Services</a><a href="portfolio.html">Portfolio</a><a href="faq.html">FAQs</a>
+        </div>
+        <div class="footer-col">
+          <h3>Get in Touch</h3>
+          <p>Pileru, Andhra Pradesh, India</p>
+          <a href="tel:+918328430736">+91 83284 30736</a>
+          <a href="https://wa.me/918328430736" target="_blank" rel="noopener noreferrer">WhatsApp Us</a>
+          <a href="contact.html">Send an Enquiry</a>
+        </div>
+      </div>
+      <div class="legal">
+        <span>© 2026 LUMARK SOFTWARE SOLUTIONS & TECHNOLOGIES. All rights reserved.</span>
+        <div class="legal-links"><a href="privacy-policy.html">Privacy Policy</a><a href="terms-and-conditions.html">Terms & Conditions</a><a href="disclaimer.html">Disclaimer</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuButton = document.querySelector(".menu-btn");
+    const navigation = document.querySelector("#primary-navigation");
+    menuButton.addEventListener("click", () => {
+      const isOpen = navigation.classList.toggle("open");
+      menuButton.setAttribute("aria-expanded", String(isOpen));
+      menuButton.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
+    });
+    navigation.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        navigation.classList.remove("open");
+        menuButton.setAttribute("aria-expanded", "false");
+        menuButton.setAttribute("aria-label", "Open navigation");
+      });
+    });
+
+    document.querySelectorAll(".question").forEach(button => {
+      button.addEventListener("click", () => {
+        const currentlyOpen = button.getAttribute("aria-expanded") === "true";
+        document.querySelectorAll(".question").forEach(item => {
+          item.setAttribute("aria-expanded", "false");
+          item.querySelector(".symbol").textContent = "+";
+          document.getElementById(item.getAttribute("aria-controls")).hidden = true;
+          item.closest(".faq").setAttribute("data-open", "false");
+        });
+        if (!currentlyOpen) {
+          button.setAttribute("aria-expanded", "true");
+          button.querySelector(".symbol").textContent = "−";
+          document.getElementById(button.getAttribute("aria-controls")).hidden = false;
+          button.closest(".faq").setAttribute("data-open", "true");
+        }
+      });
+    });
+  </script>
+</body>
+</html>

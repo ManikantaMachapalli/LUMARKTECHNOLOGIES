@@ -1,0 +1,301 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="theme-color" content="#071426">
+  <meta name="description" content="Contact LUMARK SOFTWARE SOLUTIONS & TECHNOLOGIES for professional digital and software solutions.">
+
+  <title>Contact Us | LUMARK Technologies</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #071426;
+      color: #ffffff;
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #1b344d;
+    }
+
+    .logo {
+      font-size: 25px;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+
+    .logo span {
+      color: #00d6c9;
+    }
+
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      margin-left: 25px;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #00d6c9;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 75px 20px 45px;
+    }
+
+    .hero h1 {
+      font-size: clamp(35px, 6vw, 55px);
+      margin-bottom: 15px;
+    }
+
+    .hero h1 span {
+      color: #00d6c9;
+    }
+
+    .hero p {
+      color: #aab7c8;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto 80px;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 35px;
+    }
+
+    .info, .form-box {
+      background: #0d2036;
+      border: 1px solid #1d3b55;
+      border-radius: 16px;
+      padding: 35px;
+    }
+
+    h2 {
+      font-size: 25px;
+      margin-bottom: 20px;
+    }
+
+    .info p {
+      color: #aab7c8;
+      margin: 15px 0;
+      overflow-wrap: anywhere;
+    }
+
+    .info strong {
+      color: #00d6c9;
+    }
+
+    .info a {
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    .info a:hover {
+      color: #00d6c9;
+    }
+
+    .tagline {
+      margin-top: 30px;
+      color: #00d6c9;
+      font-weight: bold;
+    }
+
+    label {
+      display: block;
+      margin: 15px 0 7px;
+      font-size: 14px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 13px;
+      border: 1px solid #29435c;
+      border-radius: 7px;
+      background: #071426;
+      color: #ffffff;
+      outline: none;
+      font-size: 15px;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: #00d6c9;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+
+    button {
+      width: 100%;
+      margin-top: 22px;
+      padding: 15px;
+      border: none;
+      border-radius: 7px;
+      background: #00d6c9;
+      color: #071426;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #ffffff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      border-top: 1px solid #1b344d;
+      color: #8494a8;
+      font-size: 13px;
+    }
+
+    @media (max-width: 750px) {
+      header {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav a {
+        margin: 0 9px;
+      }
+
+      .container {
+        grid-template-columns: 1fr;
+      }
+
+      .info, .form-box {
+        padding: 25px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">LUMARK<span>.</span></div>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="index.html#services">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Let's <span>Connect.</span></h1>
+    <p>Have a project in mind? Let's discuss how we can help your business grow.</p>
+  </section>
+
+  <main class="container">
+
+    <section class="info">
+      <h2>Get in Touch</h2>
+
+      <p><strong>Company</strong><br>
+      LUMARK SOFTWARE SOLUTIONS & TECHNOLOGIES</p>
+
+      <p><strong>Location</strong><br>
+      Pileru, Andhra Pradesh, India</p>
+
+      <p><strong>Phone / WhatsApp</strong><br>
+      <a href="tel:+918328430736">+91 8328430736</a></p>
+
+      <p><strong>Email</strong><br>
+      Add your official business email before publishing.</p>
+
+      <p><strong>Website</strong><br>
+      www.lumarktechnologies.com</p>
+
+      <div class="tagline">
+        Your Growth. Our Technology.
+      </div>
+    </section>
+
+    <section class="form-box">
+      <h2>Send an Enquiry</h2>
+
+      <form id="contactForm">
+
+        <label for="name">Full Name *</label>
+        <input id="name" name="name" type="text"
+          placeholder="Enter your name" required>
+
+        <label for="phone">Phone Number *</label>
+        <input id="phone" name="phone" type="tel"
+          placeholder="Enter your phone number"
+          pattern="[0-9+() -]{10,18}" required>
+
+        <label for="service">Select a Service *</label>
+        <select id="service" name="service" required>
+          <option value="">Choose a service</option>
+          <option>Website Development</option>
+          <option>Mobile App Development</option>
+          <option>Digital Marketing</option>
+          <option>Logo & Graphic Design</option>
+          <option>Business Digital Solutions</option>
+          <option>Other Enquiry</option>
+        </select>
+
+        <label for="message">Project Details *</label>
+        <textarea id="message" name="message"
+          placeholder="Tell us about your requirements..."
+          required></textarea>
+
+        <button type="submit">Send Enquiry on WhatsApp</button>
+
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    © 2026 LUMARK SOFTWARE SOLUTIONS & TECHNOLOGIES.
+    All Rights Reserved.
+  </footer>
+
+  <script>
+    document.getElementById("contactForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+
+      const name = document.getElementById("name").value.trim();
+      const phone = document.getElementById("phone").value.trim();
+      const service = document.getElementById("service").value;
+      const message = document.getElementById("message").value.trim();
+
+      const whatsappMessage =
+        "Hello LUMARK Technologies!%0A%0A" +
+        "Name: " + encodeURIComponent(name) + "%0A" +
+        "Phone: " + encodeURIComponent(phone) + "%0A" +
+        "Service: " + encodeURIComponent(service) + "%0A" +
+        "Project Details: " + encodeURIComponent(message);
+
+      const whatsappURL =
+        "https://wa.me/918328430736?text=" + whatsappMessage;
+
+      window.open(whatsappURL, "_blank", "noopener,noreferrer");
+    });
+  </script>
+
+</body>
+</html>

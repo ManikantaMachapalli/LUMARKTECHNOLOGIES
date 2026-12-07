@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071426">
+  <meta name="description" content="Website disclaimer for LUMARK SOFTWARE SOLUTIONS & TECHNOLOGIES, including service information, portfolio examples, and third-party services.">
+  <meta name="robots" content="index, follow">
+  <title>Disclaimer | LUMARK SOFTWARE SOLUTIONS &amp; TECHNOLOGIES</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #071426;
+      --surface: #0d1d31;
+      --surface-2: #10243a;
+      --line: #203852;
+      --text: #edf4fb;
+      --muted: #aebed0;
+      --teal: #19d3c5;
+      --teal-dark: #071f29;
+      --max: 1120px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      min-height: 100vh; background: var(--bg); color: var(--text);
+      font-family: "DM Sans", Arial, sans-serif; line-height: 1.75;
+    }
+    a { color: var(--teal); }
+    a:focus-visible, button:focus-visible { outline: 3px solid var(--teal); outline-offset: 4px; }
+    .skip-link {
+      position: absolute; left: -9999px; top: 10px; z-index: 1000;
+      padding: 10px 14px; background: var(--teal); color: var(--bg);
+      border-radius: 6px; font-weight: 700;
+    }
+    .skip-link:focus { left: 12px; }
+    .site-header {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(7,20,38,.94); border-bottom: 1px solid rgba(80,112,145,.28);
+      backdrop-filter: blur(14px);
+    }
+    .nav-wrap {
+      max-width: var(--max); min-height: 76px; margin: auto; padding: 0 24px;
+      display: flex; align-items: center; justify-content: space-between; gap: 24px;
+    }
+    .brand {
+      color: var(--text); text-decoration: none; font-family: Manrope, sans-serif;
+      font-size: 19px; font-weight: 800; letter-spacing: -.5px; white-space: nowrap;
+    }
+    .brand span { color: var(--teal); }
+    .nav-links { display: flex; align-items: center; gap: 22px; }
+    .nav-links a {
+      color: #c5d2e0; text-decoration: none; font-size: 13px; font-weight: 700;
+      transition: color .2s ease;
+    }
+    .nav-links a:hover { color: var(--teal); }
+    .menu-toggle {
+      display: none; border: 1px solid var(--line); border-radius: 8px;
+      background: var(--surface); color: var(--text); padding: 9px 12px;
+      font: inherit; font-weight: 700; cursor: pointer;
+    }
+    .hero {
+      padding: 76px 24px 46px;
+      background: radial-gradient(ellipse at 15% 0%, rgba(25,211,197,.12), transparent 48%);
+    }
+    .hero-inner { max-width: 900px; margin: auto; }
+    .eyebrow {
+      display: inline-block; color: var(--teal); font-size: 12px;
+      font-weight: 800; letter-spacing: 2px; text-transform: uppercase;
+    }
+    h1 {
+      margin: 12px 0; font-family: Manrope, sans-serif;
+      font-size: clamp(36px, 6vw, 56px); line-height: 1.12; letter-spacing: -1.8px;
+    }
+    .hero p { max-width: 740px; color: var(--muted); font-size: 16px; }
+    .updated { margin-top: 18px; color: #8298b0; font-size: 13px; }
+    main { max-width: 900px; margin: 0 auto; padding: 0 24px 76px; }
+    .notice {
+      margin: 10px 0 34px; padding: 20px 22px;
+      background: var(--surface-2); border: 1px solid #29445f;
+      border-left: 4px solid var(--teal); border-radius: 10px;
+    }
+    .notice strong { display: block; margin-bottom: 5px; color: var(--text); }
+    .notice p { margin: 0; color: var(--muted); }
+    .policy-section { padding: 25px 0; border-bottom: 1px solid rgba(80,112,145,.22); }
+    h2 {
+      margin-bottom: 10px; color: var(--text);
+      font-family: Manrope, sans-serif; font-size: 20px; line-height: 1.35;
+    }
+    p, li { color: var(--muted); font-size: 15px; }
+    p + p { margin-top: 12px; }
+    ul { margin: 12px 0 0 22px; }
+    li { margin: 7px 0; padding-left: 3px; }
+    .contact-card {
+      margin-top: 16px; padding: 20px; background: var(--surface);
+      border: 1px solid var(--line); border-radius: 10px;
+    }
+    .contact-card strong { color: var(--text); }
+    .contact-card p + p { margin-top: 5px; }
+    .back-link {
+      display: inline-flex; align-items: center; justify-content: center;
+      margin-top: 30px; padding: 12px 19px; border-radius: 7px;
+      background: var(--teal); color: var(--teal-dark); text-decoration: none;
+      font-size: 14px; font-weight: 800; transition: transform .2s ease, background .2s ease;
+    }
+    .back-link:hover { background: #55e5da; transform: translateY(-2px); }
+    .site-footer { border-top: 1px solid var(--line); padding: 28px 24px; background: #06111f; }
+    .footer-inner {
+      max-width: var(--max); margin: auto; display: flex;
+      justify-content: space-between; align-items: center; gap: 18px; flex-wrap: wrap;
+    }
+    .footer-inner p { color: #8195aa; font-size: 12px; }
+    .footer-links { display: flex; gap: 17px; flex-wrap: wrap; }
+    .footer-links a { color: #aebed0; font-size: 12px; text-decoration: none; }
+    .footer-links a:hover { color: var(--teal); }
+    @media (max-width: 820px) {
+      .menu-toggle { display: inline-block; }
+      .nav-links {
+        display: none; position: absolute; top: 75px; left: 0; right: 0;
+        padding: 18px 24px 22px; background: #09182a;
+        border-bottom: 1px solid var(--line); flex-direction: column;
+        align-items: flex-start; gap: 16px;
+      }
+      .nav-links.open { display: flex; }
+      .nav-links a { font-size: 14px; }
+    }
+    @media (max-width: 480px) {
+      .nav-wrap { min-height: 68px; padding: 0 18px; }
+      .brand { font-size: 16px; }
+      .nav-links { top: 67px; }
+      .hero { padding: 58px 20px 34px; }
+      main { padding: 0 20px 58px; }
+      .notice { padding: 17px; }
+      .policy-section { padding: 22px 0; }
+      .footer-inner { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="LUMARK Technologies home">LUMARK <span>TECHNOLOGIES</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
+      <div class="nav-links" id="primary-navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="index.html#industries">Industries</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <span class="eyebrow">Important information</span>
+      <h1>Disclaimer</h1>
+      <p>This Disclaimer explains the general limitations relating to information, service descriptions, examples, and external resources published on the LUMARK SOFTWARE SOLUTIONS &amp; TECHNOLOGIES website.</p>
+      <div class="updated">Last updated: December 7, 2026</div>
+    </div>
+  </section>
+
+  <main id="main-content">
+    <div class="notice">
+      <strong>Please read before relying on website information</strong>
+      <p>The content on this website is provided for general information. Actual project requirements, deliverables, timelines, technical feasibility, and service conditions are confirmed separately with each customer in a project proposal or written agreement.</p>
+    </div>
+
+    <section class="policy-section">
+      <h2>1. General Information</h2>
+      <p>We make reasonable efforts to keep the information on this website useful and up to date. However, information may change, become outdated, or contain errors. We do not guarantee that every page is complete, accurate, or current at all times. Please contact us to confirm details relevant to your requirements.</p>
+    </section>
+
+    <section class="policy-section">
+      <h2>2. Service Information</h2>
+      <p>Descriptions of website development, mobile applications, software solutions, digital marketing, graphic design, and other services explain the types of work we may be able to undertake. They are general descriptions and are not, by themselves, a binding offer or guarantee that a particular service is available or suitable.</p>
+      <p>Service availability and suitability depend on your requirements, project scope, technical feasibility, resources, third-party dependencies, and a separate discussion and agreement.</p>
+    </section>
+
+    <section class="policy-section">
+      <h2>3. Portfolio and Project Examples</h2>
+      <p>Some portfolio items, screenshots, layouts, or visual examples displayed on this website may be illustrative concepts created to demonstrate design approaches or possible functionality.</p>
+      <p>Unless an item is expressly identified as a completed customer project, an illustrative example should not be interpreted as evidence of a completed client engagement, customer endorsement, or independently verified business result. Any client names, logos, or third-party materials should be used only where we have permission or another lawful basis.</p>
+    </section>
+
+    <section class="policy-section">
+      <h2>4. Results and Performance</h2>
+      <p>Results from websites, software applications, search visibility, digital marketing, automation, or other technology services can vary. Outcomes may depend on factors outside our control, including customer decisions, competition, market conditions, platform algorithms, advertising budgets, hosting providers, and third-party services.</p>
+      <p>We do not guarantee specific business growth, search rankings, customer enquiries, revenue, app downloads, or other commercial outcomes unless a specific measurable commitment is expressly included in a written project agreement.</p>
+    </section>
+
+    <section class="policy-section">
+      <h2>5. Technology and Third-Party Platforms</h2>
+      <p>Browsers, operating systems, hosting providers, software libraries, APIs, advertising platforms, app stores, and other third-party services may change their features, availability, technical requirements, or policies. Such changes may affect a project or its operation.</p>
+      <p>We are not responsible for independent changes, outages, suspensions, or policy decisions made by third-party providers. Where relevant, responsibilities for third-party dependencies should be addressed in the project agreement.</p>
+    </section>
+
+    <section class="policy-section">
+      <h2>6. External Links</h2>
+      <p>This website may include links to third-party websites or platforms for convenience or reference. We do not control those websites and do not guarantee the accuracy, security, availability, or content of external resources. Visiting an external link is at your discretion and subject to the third party's terms and privacy policy.</p>
+    </section>
+
+    <section class="policy-section">
+      <h2>7. No Professional Advice</h2>
+      <p>Information on this website is general information about technology and digital services. It is not legal, financial, tax, investment, or other regulated professional advice. You should obtain advice from a suitably qualified professional where your circumstances require it.</p>
+    </section>
+
+    <section class="policy-section">
+      <h2>8. Limitation of Responsibility</h2>
+      <p>To the extent permitted by applicable law, LUMARK is not responsible for loss arising from reliance on general website information that has not been separately confirmed for your project, or from temporary website unavailability or third-party services outside our reasonable control.</p>
+      <p>Nothing in this Disclaimer excludes or limits any responsibility or liability that cannot lawfully be excluded or limited. Project-specific rights and responsibilities are governed by the relevant written agreement and applicable law.</p>
+    </section>
+
+    <section class="policy-section">
+      <h2>9. Changes to This Disclaimer</h2>
+      <p>We may revise this Disclaimer when website content, services, or business practices change. The latest version will be published on this page with a revised “Last updated” date. Please review this page periodically.</p>
+    </section>
+
+    <section class="policy-section">
+      <h2>10. Contact Us</h2>
+      <p>If you need clarification about information published on this website, please contact:</p>
+      <div class="contact-card">
+        <p><strong>LUMARK SOFTWARE SOLUTIONS &amp; TECHNOLOGIES</strong></p>
+        <p>Pileru, Andhra Pradesh, India</p>
+        <p>Phone: <a href="tel:+918328430736">+91 83284 30736</a></p>
+        <p>WhatsApp: <a href="https://wa.me/918328430736" target="_blank" rel="noopener noreferrer">Chat with us</a></p>
+      </div>
+    </section>
+
+    <a class="back-link" href="index.html">← Back to Home</a>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>© 2026 LUMARK SOFTWARE SOLUTIONS &amp; TECHNOLOGIES. All rights reserved.</p>
+      <div class="footer-links" aria-label="Legal links">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+        <a href="disclaimer.html" aria-current="page">Disclaimer</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuButton = document.querySelector(".menu-toggle");
+    const navigation = document.querySelector("#primary-navigation");
+
+    menuButton.addEventListener("click", () => {
+      const isOpen = menuButton.getAttribute("aria-expanded") === "true";
+      menuButton.setAttribute("aria-expanded", String(!isOpen));
+      navigation.classList.toggle("open", !isOpen);
+    });
+
+    navigation.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        navigation.classList.remove("open");
+        menuButton.setAttribute("aria-expanded", "false");
+      });
+    });
+  </script>
+</body>
+</html>

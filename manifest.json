@@ -1,0 +1,12 @@
+
+{
+  "name": "LUMARK SOFTWARE SOLUTIONS & TECHNOLOGIES",
+  "short_name": "LUMARK",
+  "description": "Professional software development, web design and digital solutions.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#071426",
+  "theme_color": "#071426"
+}

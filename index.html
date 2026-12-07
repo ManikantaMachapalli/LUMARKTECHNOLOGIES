@@ -1,0 +1,2321 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#071426">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>LUMARK SOFTWARE SOLUTIONS & TECHNOLOGIES | IT Solutions</title>
+
+<meta name="description" content="LUMARK SOFTWARE SOLUTIONS & TECHNOLOGIES provides professional web development, software solutions, digital marketing, branding and business technology services in Pileru, Andhra Pradesh.">
+
+<meta name="keywords" content="LUMARK, Software Solutions, IT Company, Web Development, Digital Marketing, Pileru, Andhra Pradesh">
+
+<meta name="author" content="LUMARK SOFTWARE SOLUTIONS & TECHNOLOGIES">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="LUMARK SOFTWARE SOLUTIONS & TECHNOLOGIES">
+<meta property="og:description" content="Technology and digital solutions for businesses. Based in Pileru, Andhra Pradesh, India.">
+<meta property="og:image" content="social-preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="LUMARK SOFTWARE SOLUTIONS & TECHNOLOGIES">
+<meta name="twitter:description" content="Technology and digital solutions for businesses.">
+<meta name="twitter:image" content="social-preview.png">
+<meta name="theme-color" content="#081426">
+
+<style>
+
+/* =====================================
+   01. GLOBAL DESIGN
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg: #081426;
+    --bg-light: #0D1D34;
+    --card: #12243C;
+    --card-hover: #192F4B;
+    --teal: #16D5CE;
+    --teal-dark: #0BB5B0;
+    --white: #FFFFFF;
+    --text: #B6C4D8;
+    --border: rgba(255,255,255,0.10);
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--bg);
+    color: var(--white);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 10px;
+    z-index: 2000;
+    padding: 10px 14px;
+    background: var(--teal);
+    color: var(--bg);
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.skip-link:focus {
+    left: 10px;
+}
+
+button, input, textarea, select {
+    font: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section {
+    padding: 100px 0;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 55px;
+}
+
+.section-heading .eyebrow {
+    color: var(--teal);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.section-heading h2 {
+    font-size: clamp(30px, 4vw, 43px);
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.section-heading p {
+    color: var(--text);
+    font-size: 15px;
+}
+
+.highlight {
+    color: var(--teal);
+}
+
+.gradient-text {
+    background: linear-gradient(90deg, #16D5CE, #82F3E8);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 24px;
+    border-radius: 7px;
+    font-weight: bold;
+    transition: .3s;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background: var(--teal);
+    color: #061626;
+    border: 1px solid var(--teal);
+}
+
+.btn-primary:hover {
+    background: #FFFFFF;
+    border-color: white;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    border: 1px solid rgba(22,213,206,.6);
+    color: white;
+}
+
+.btn-outline:hover {
+    background: var(--teal);
+    color: var(--bg);
+}
+
+.section-dark {
+    background: var(--bg-light);
+}
+
+/* =====================================
+   02. HEADER & NAVIGATION
+===================================== */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(8,20,38,.94);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+    height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-symbol {
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+    border: 2px solid var(--teal);
+    border-radius: 12px;
+    color: var(--teal);
+    font-size: 25px;
+    font-weight: 900;
+    transform: skew(-5deg);
+}
+
+.brand-name {
+    font-size: 23px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    line-height: 1.2;
+}
+
+.brand-name span {
+    display: block;
+    font-size: 8px;
+    color: var(--teal);
+    letter-spacing: 1.1px;
+    margin-top: 4px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    list-style: none;
+}
+
+.nav-links a {
+    font-size: 13px;
+    color: var(--text);
+    transition: .3s;
+}
+
+.nav-links a:hover,
+.nav-links a:focus-visible,
+.nav-links a.active {
+    color: var(--teal);
+}
+
+.nav-cta {
+    padding: 11px 18px;
+    border-radius: 6px;
+    background: var(--teal);
+    color: var(--bg);
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.menu-toggle {
+    display: none;
+    color: white;
+    background: transparent;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* =====================================
+   03. HERO SECTION
+===================================== */
+
+.hero {
+    min-height: 680px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    background:
+    radial-gradient(ellipse at 75% 40%, rgba(15,183,181,.16), transparent 40%),
+    linear-gradient(120deg, #081426, #0C1E35);
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    border: 1px solid rgba(22,213,206,.12);
+    border-radius: 50%;
+    right: -150px;
+    top: 50px;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    border: 1px solid rgba(22,213,206,.12);
+    border-radius: 50%;
+    right: -75px;
+    top: 125px;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: 1.2fr .8fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.hero-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 15px;
+    border: 1px solid rgba(22,213,206,.3);
+    border-radius: 30px;
+    color: var(--teal);
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 27px;
+}
+
+.status-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--teal);
+    box-shadow: 0 0 10px var(--teal);
+}
+
+.hero h1 {
+    font-size: clamp(39px, 5vw, 66px);
+    line-height: 1.13;
+    letter-spacing: -2px;
+    margin-bottom: 25px;
+}
+
+.hero-description {
+    max-width: 600px;
+    color: var(--text);
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 33px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.hero-location {
+    color: var(--text);
+    margin-top: 30px;
+    font-size: 13px;
+}
+
+.hero-location span {
+    color: var(--teal);
+}
+
+/* HERO VISUAL */
+
+.hero-visual {
+    position: relative;
+    min-height: 410px;
+    display: grid;
+    place-items: center;
+}
+
+.tech-circle {
+    width: 310px;
+    height: 310px;
+    border-radius: 50%;
+    border: 1px solid rgba(22,213,206,.45);
+    display: grid;
+    place-items: center;
+    box-shadow: 0 0 80px rgba(22,213,206,.12);
+    position: relative;
+}
+
+.tech-circle::before {
+    content: "";
+    position: absolute;
+    width: 245px;
+    height: 245px;
+    border: 1px dashed rgba(22,213,206,.45);
+    border-radius: 50%;
+    animation: rotate 25s linear infinite;
+}
+
+.tech-logo {
+    width: 165px;
+    height: 165px;
+    border-radius: 30px;
+    background: linear-gradient(145deg, #153A50, #0C2039);
+    border: 1px solid var(--teal);
+    display: grid;
+    place-items: center;
+    color: var(--teal);
+    font-size: 105px;
+    font-weight: 900;
+    box-shadow: 0 0 50px rgba(22,213,206,.18);
+}
+
+.floating-card {
+    position: absolute;
+    background: #142944;
+    border: 1px solid rgba(22,213,206,.35);
+    padding: 13px 17px;
+    border-radius: 10px;
+    font-size: 12px;
+    color: white;
+    box-shadow: 0 10px 30px #0005;
+}
+
+.floating-card strong {
+    display: block;
+    color: var(--teal);
+    font-size: 16px;
+}
+
+.float-one {
+    top: 40px;
+    right: -10px;
+}
+
+.float-two {
+    bottom: 45px;
+    left: -5px;
+}
+
+@keyframes rotate {
+    to { transform: rotate(360deg); }
+}
+
+/* =====================================
+   04. ABOUT SECTION
+===================================== */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.about-visual {
+    min-height: 350px;
+    border-radius: 18px;
+    background:
+    radial-gradient(circle at center, rgba(22,213,206,.2), transparent 55%),
+    #122943;
+    border: 1px solid var(--border);
+    display: grid;
+    place-items: center;
+    text-align: center;
+}
+
+.about-visual h2 {
+    font-size: 48px;
+    letter-spacing: 7px;
+}
+
+.about-visual p {
+    color: var(--teal);
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.about-content .eyebrow {
+    color: var(--teal);
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.about-content h2 {
+    font-size: 37px;
+    line-height: 1.3;
+    margin: 15px 0 20px;
+}
+
+.about-content p {
+    color: var(--text);
+    margin-bottom: 18px;
+}
+
+.about-points {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-top: 25px;
+}
+
+.about-point {
+    color: white;
+    font-size: 13px;
+}
+
+.about-point span {
+    color: var(--teal);
+    margin-right: 7px;
+}
+
+/* =====================================
+   05. SERVICES
+===================================== */
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.service-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    padding: 32px 27px;
+    transition: .35s;
+    position: relative;
+    overflow: hidden;
+}
+
+.service-card::before {
+    content: "";
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background: rgba(22,213,206,.06);
+    border-radius: 50%;
+    right: -35px;
+    top: -35px;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    background: var(--card-hover);
+    border-color: var(--teal);
+}
+
+.service-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 12px;
+    background: rgba(22,213,206,.12);
+    color: var(--teal);
+    display: grid;
+    place-items: center;
+    font-size: 23px;
+    font-weight: bold;
+    margin-bottom: 24px;
+}
+
+.service-card h3 {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: var(--text);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.service-card a {
+    display: inline-block;
+    margin-top: 20px;
+    font-size: 12px;
+    color: var(--teal);
+    font-weight: bold;
+}
+
+/* =====================================
+   06. WHY CHOOSE US
+===================================== */
+
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.why-card {
+    padding: 28px;
+    border-left: 2px solid var(--teal);
+    background: rgba(255,255,255,.035);
+}
+
+.why-card h3 {
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+.why-card p {
+    color: var(--text);
+    font-size: 13px;
+}
+
+/* =====================================
+   07. INDUSTRIES
+===================================== */
+
+.industries-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.industry {
+    padding: 28px 15px;
+    text-align: center;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    transition: .3s;
+}
+
+.industry:hover {
+    border-color: var(--teal);
+    transform: translateY(-5px);
+}
+
+.industry-icon {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.industry h3 {
+    font-size: 14px;
+}
+
+/* =====================================
+   08. WORKING PROCESS
+===================================== */
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.process-card {
+    text-align: center;
+    padding: 28px 20px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.process-number {
+    font-size: 38px;
+    font-weight: 900;
+    color: var(--teal);
+    margin-bottom: 12px;
+}
+
+.process-card h3 {
+    margin-bottom: 10px;
+}
+
+.process-card p {
+    font-size: 13px;
+    color: var(--text);
+}
+
+/* =====================================
+   09. PORTFOLIO
+===================================== */
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.portfolio-card {
+    min-height: 235px;
+    padding: 28px;
+    background: linear-gradient(145deg, #142A45, #0C1C31);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    transition: .3s;
+}
+
+.portfolio-card:hover {
+    border-color: var(--teal);
+    transform: translateY(-5px);
+}
+
+.portfolio-tag {
+    color: var(--teal);
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.portfolio-card h3 {
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.portfolio-card p {
+    color: var(--text);
+    font-size: 13px;
+}
+
+/* =====================================
+   10. CALL TO ACTION
+===================================== */
+
+.cta {
+    background:
+    radial-gradient(circle at 50% 50%, rgba(22,213,206,.15), transparent 60%),
+    #10233B;
+    padding: 85px 20px;
+    text-align: center;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.cta h2 {
+    font-size: clamp(30px, 4vw, 43px);
+    margin-bottom: 15px;
+}
+
+.cta p {
+    color: var(--text);
+    margin-bottom: 28px;
+}
+
+/* =====================================
+   11. CONTACT
+===================================== */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 50px;
+}
+
+.contact-info h3 {
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.contact-info > p {
+    color: var(--text);
+    margin-bottom: 28px;
+}
+
+.contact-detail {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 17px;
+    margin-bottom: 15px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+}
+
+.contact-icon {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    background: rgba(22,213,206,.12);
+    color: var(--teal);
+    border-radius: 8px;
+}
+
+.contact-detail small {
+    color: var(--text);
+    display: block;
+}
+
+.contact-detail strong {
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.contact-form {
+    padding: 30px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+}
+
+.contact-form h3 {
+    font-size: 23px;
+    margin-bottom: 22px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.form-group {
+    margin-bottom: 17px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 12px;
+    margin-bottom: 8px;
+    color: var(--text);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 14px;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+    background: #09172A;
+    color: white;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: var(--teal);
+}
+
+.form-group textarea {
+    min-height: 115px;
+    resize: vertical;
+}
+
+.form-group select option {
+    background: #09172A;
+}
+
+.form-submit {
+    width: 100%;
+    padding: 15px;
+    background: var(--teal);
+    border: none;
+    border-radius: 6px;
+    color: #081426;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.form-submit:hover {
+    background: white;
+}
+
+/* =====================================
+   12. FOOTER
+===================================== */
+
+.footer {
+    background: #050D19;
+    padding: 65px 0 25px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 45px;
+    padding-bottom: 40px;
+}
+
+.footer-brand h2 {
+    font-size: 23px;
+    letter-spacing: 1px;
+    color: var(--teal);
+}
+
+.footer-brand p {
+    color: var(--text);
+    font-size: 13px;
+    margin-top: 15px;
+    max-width: 330px;
+}
+
+.footer-column h3 {
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+.footer-column a {
+    display: block;
+    color: var(--text);
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.footer-column a:hover {
+    color: var(--teal);
+}
+
+.footer-bottom {
+    border-top: 1px solid var(--border);
+    padding-top: 22px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+    color: var(--text);
+    font-size: 12px;
+}
+
+/* =====================================
+   13. FLOATING WHATSAPP
+===================================== */
+
+.whatsapp-float {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background: #25D366;
+    color: white;
+    display: grid;
+    place-items: center;
+    font-size: 27px;
+    font-weight: bold;
+    z-index: 999;
+    box-shadow: 0 5px 25px rgba(37,211,102,.3);
+    transition: .3s;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+}
+
+/* =====================================
+   14. SCROLL ANIMATION
+===================================== */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity .7s ease, transform .7s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* =====================================
+   15. RESPONSIVE DESIGN
+===================================== */
+
+@media(max-width: 1000px) {
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero-content {
+        gap: 25px;
+    }
+
+    .tech-circle {
+        width: 260px;
+        height: 260px;
+    }
+
+    .tech-logo {
+        width: 140px;
+        height: 140px;
+        font-size: 85px;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 750px) {
+
+    .navbar {
+        height: 72px;
+    }
+
+    .brand-name {
+        font-size: 19px;
+    }
+
+    .brand-name span {
+        font-size: 7px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-cta {
+        display: none;
+    }
+
+    .nav-links {
+        position: absolute;
+        display: none;
+        top: 72px;
+        left: 0;
+        width: 100%;
+        background: #0D1D34;
+        padding: 25px 5%;
+        flex-direction: column;
+        align-items: flex-start;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+        font-size: 15px;
+    }
+
+    .hero {
+        padding: 80px 0 55px;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .hero h1 {
+        letter-spacing: -1px;
+    }
+
+    .hero-visual {
+        min-height: 330px;
+    }
+
+    .about-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .about-visual {
+        min-height: 250px;
+    }
+
+    .services-grid,
+    .why-grid,
+    .portfolio-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .industries-grid,
+    .process-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+}
+
+@media(max-width: 480px) {
+
+    .container {
+        width: 91%;
+    }
+
+    .section {
+        padding: 70px 0;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    .services-grid,
+    .why-grid,
+    .portfolio-grid,
+    .industries-grid,
+    .process-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-points {
+        grid-template-columns: 1fr;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .contact-form {
+        padding: 20px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .float-one {
+        right: -3px;
+    }
+
+    .float-two {
+        left: -3px;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .reveal {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<script>
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("./sw.js")
+        .catch(error => console.error("Service Worker Error:", error));
+    });
+  }
+</script>
+
+<header class="header">
+    <div class="container navbar">
+
+        <a href="index.html" class="brand" aria-label="LUMARK home">
+
+            <div class="brand-symbol">L</div>
+
+            <div class="brand-name">
+                LUMARK
+                <span>SOFTWARE SOLUTIONS & TECHNOLOGIES</span>
+            </div>
+
+        </a>
+
+        <nav>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="#industries">Industries</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <a href="contact.html" class="nav-cta">
+            Let's Talk →
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+            ☰
+        </button>
+
+    </div>
+</header>
+
+
+<!-- =====================================
+     HERO
+===================================== -->
+
+<main id="main-content">
+<section class="hero" id="home">
+
+    <div class="container hero-content">
+
+        <div class="hero-text">
+
+            <div class="hero-label">
+                <span class="status-dot"></span>
+                IT & DIGITAL SOLUTIONS COMPANY
+            </div>
+
+            <h1>
+                Transforming Ideas Into
+                <span class="gradient-text">Digital Success.</span>
+            </h1>
+
+            <p class="hero-description">
+                We help businesses build their digital presence,
+                strengthen their brand and grow with technology.
+
+                From professional websites and software solutions
+                to digital marketing and creative branding,
+                we bring your business vision to life.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="contact.html" class="btn btn-primary">
+                    Start Your Project →
+                </a>
+
+                <a href="#services" class="btn btn-outline">
+                    Explore Our Services
+                </a>
+
+            </div>
+
+            <div class="hero-location">
+                <span>📍</span>
+                Pileru, Andhra Pradesh, India
+            </div>
+
+        </div>
+
+
+        <div class="hero-visual">
+
+            <div class="tech-circle">
+
+                <div class="tech-logo">L</div>
+
+            </div>
+
+            <div class="floating-card float-one">
+                <strong>Digital</strong>
+                Innovation
+            </div>
+
+            <div class="floating-card float-two">
+                <strong>Technology</strong>
+                Business Growth
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     ABOUT
+===================================== -->
+
+<section class="section section-dark" id="about">
+
+    <div class="container about-grid">
+
+        <div class="about-visual reveal">
+
+            <div>
+                <h2>LUMARK</h2>
+                <p>SOFTWARE SOLUTIONS & TECHNOLOGIES</p>
+            </div>
+
+        </div>
+
+        <div class="about-content reveal">
+
+            <span class="eyebrow">ABOUT OUR COMPANY</span>
+
+            <h2>
+                Your Digital Growth Partner for a
+                <span class="highlight">Smarter Future.</span>
+            </h2>
+
+            <p>
+                LUMARK SOFTWARE SOLUTIONS & TECHNOLOGIES
+                is an emerging technology and digital solutions
+                company based in Pileru, Andhra Pradesh.
+            </p>
+
+            <p>
+                We focus on helping startups, small businesses,
+                educational institutions and growing organizations
+                establish a strong digital presence through
+                innovative, practical and business-focused solutions.
+            </p>
+
+            <p>
+                Our approach combines technology, creativity
+                and business understanding to deliver solutions
+                that create real value.
+            </p>
+
+            <div class="about-points">
+
+                <div class="about-point">
+                    <span>✓</span> Client-Focused Approach
+                </div>
+
+                <div class="about-point">
+                    <span>✓</span> Practical Solutions
+                </div>
+
+                <div class="about-point">
+                    <span>✓</span> Creative Thinking
+                </div>
+
+                <div class="about-point">
+                    <span>✓</span> Continuous Support
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     SERVICES
+===================================== -->
+
+<section class="section" id="services">
+
+    <div class="container">
+
+        <div class="section-heading reveal">
+
+            <span class="eyebrow">WHAT WE OFFER</span>
+
+            <h2>Our <span class="highlight">Services</span></h2>
+
+            <p>
+                Complete digital and technology solutions
+                designed to support your business journey.
+            </p>
+
+        </div>
+
+
+        <div class="services-grid">
+
+            <div class="service-card reveal">
+
+                <div class="service-icon">01</div>
+
+                <h3>Web Development</h3>
+
+                <p>
+                    Modern business websites, landing pages,
+                    e-commerce platforms, custom web applications
+                    and responsive website development.
+                </p>
+
+                <a href="contact.html">Discuss Your Project →</a>
+
+            </div>
+
+
+            <div class="service-card reveal">
+
+                <div class="service-icon">02</div>
+
+                <h3>Software Solutions</h3>
+
+                <p>
+                    Custom software development, business
+                    applications, automation solutions and
+                    technology implementation.
+                </p>
+
+                <a href="contact.html">Discuss Your Project →</a>
+
+            </div>
+
+
+            <div class="service-card reveal">
+
+                <div class="service-icon">03</div>
+
+                <h3>Digital Marketing</h3>
+
+                <p>
+                    Search engine optimization, social media
+                    management, online advertising and
+                    digital lead generation.
+                </p>
+
+                <a href="contact.html">Discuss Your Project →</a>
+
+            </div>
+
+
+            <div class="service-card reveal">
+
+                <div class="service-icon">04</div>
+
+                <h3>Branding & Graphic Design</h3>
+
+                <p>
+                    Logo creation, visual identity, brand
+                    guidelines, posters, brochures and
+                    professional business creatives.
+                </p>
+
+                <a href="contact.html">Discuss Your Project →</a>
+
+            </div>
+
+
+            <div class="service-card reveal">
+
+                <div class="service-icon">05</div>
+
+                <h3>Business Digital Solutions</h3>
+
+                <p>
+                    Google Business Profile assistance,
+                    digital menus, online business presence,
+                    review management and digital support.
+                </p>
+
+                <a href="contact.html">Discuss Your Project →</a>
+
+            </div>
+
+
+            <div class="service-card reveal">
+
+                <div class="service-icon">06</div>
+
+                <h3>Mobile Application Solutions</h3>
+
+                <p>
+                    Android application development,
+                    business APK solutions and
+                    mobile-first digital experiences.
+                </p>
+
+                <a href="contact.html">Discuss Your Project →</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     WHY CHOOSE US
+===================================== -->
+
+<section class="section section-dark">
+
+    <div class="container">
+
+        <div class="section-heading reveal">
+
+            <span class="eyebrow">WHY LUMARK</span>
+
+            <h2>
+                Technology With a
+                <span class="highlight">Purpose.</span>
+            </h2>
+
+            <p>
+                We believe technology should solve problems,
+                simplify operations and create business opportunities.
+            </p>
+
+        </div>
+
+
+        <div class="why-grid">
+
+            <div class="why-card reveal">
+
+                <h3>Business-First Thinking</h3>
+
+                <p>
+                    We understand your objectives before
+                    recommending the right digital solution.
+                </p>
+
+            </div>
+
+
+            <div class="why-card reveal">
+
+                <h3>Modern Technology</h3>
+
+                <p>
+                    We focus on modern design, useful technology
+                    and scalable digital experiences.
+                </p>
+
+            </div>
+
+
+            <div class="why-card reveal">
+
+                <h3>Creative Execution</h3>
+
+                <p>
+                    We combine creativity and technical
+                    knowledge to build meaningful solutions.
+                </p>
+
+            </div>
+
+
+            <div class="why-card reveal">
+
+                <h3>Affordable Solutions</h3>
+
+                <p>
+                    We aim to provide practical solutions
+                    that suit different business requirements.
+                </p>
+
+            </div>
+
+
+            <div class="why-card reveal">
+
+                <h3>Client Collaboration</h3>
+
+                <p>
+                    We value communication, transparency
+                    and collaboration throughout projects.
+                </p>
+
+            </div>
+
+
+            <div class="why-card reveal">
+
+                <h3>Long-Term Support</h3>
+
+                <p>
+                    We aim to support clients beyond delivery
+                    and build lasting professional relationships.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     INDUSTRIES
+===================================== -->
+
+<section class="section" id="industries">
+
+    <div class="container">
+
+        <div class="section-heading reveal">
+
+            <span class="eyebrow">WHO WE SERVE</span>
+
+            <h2>Industries We <span class="highlight">Support</span></h2>
+
+            <p>
+                Digital solutions for businesses and organizations
+                across different industries.
+            </p>
+
+        </div>
+
+
+        <div class="industries-grid">
+
+            <div class="industry reveal">
+                <div class="industry-icon">🎓</div>
+                <h3>Education & Training</h3>
+            </div>
+
+            <div class="industry reveal">
+                <div class="industry-icon">🏢</div>
+                <h3>Startups & Businesses</h3>
+            </div>
+
+            <div class="industry reveal">
+                <div class="industry-icon">🛍️</div>
+                <h3>Retail & E-Commerce</h3>
+            </div>
+
+            <div class="industry reveal">
+                <div class="industry-icon">🏥</div>
+                <h3>Healthcare</h3>
+            </div>
+
+            <div class="industry reveal">
+                <div class="industry-icon">🍽️</div>
+                <h3>Restaurants</h3>
+            </div>
+
+            <div class="industry reveal">
+                <div class="industry-icon">🏭</div>
+                <h3>Manufacturing</h3>
+            </div>
+
+            <div class="industry reveal">
+                <div class="industry-icon">💼</div>
+                <h3>Professional Services</h3>
+            </div>
+
+            <div class="industry reveal">
+                <div class="industry-icon">🌐</div>
+                <h3>Growing Organizations</h3>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     WORKING PROCESS
+===================================== -->
+
+<section class="section section-dark">
+
+    <div class="container">
+
+        <div class="section-heading reveal">
+
+            <span class="eyebrow">OUR APPROACH</span>
+
+            <h2>How We <span class="highlight">Work</span></h2>
+
+            <p>
+                A structured process that takes your
+                ideas from concept to completion.
+            </p>
+
+        </div>
+
+
+        <div class="process-grid">
+
+            <div class="process-card reveal">
+
+                <div class="process-number">01</div>
+
+                <h3>Discover</h3>
+
+                <p>
+                    Understand your business,
+                    requirements and goals.
+                </p>
+
+            </div>
+
+
+            <div class="process-card reveal">
+
+                <div class="process-number">02</div>
+
+                <h3>Plan</h3>
+
+                <p>
+                    Define the strategy, features,
+                    timeline and project scope.
+                </p>
+
+            </div>
+
+
+            <div class="process-card reveal">
+
+                <div class="process-number">03</div>
+
+                <h3>Develop</h3>
+
+                <p>
+                    Design, develop and test
+                    the proposed solution.
+                </p>
+
+            </div>
+
+
+            <div class="process-card reveal">
+
+                <div class="process-number">04</div>
+
+                <h3>Deliver</h3>
+
+                <p>
+                    Launch the solution and
+                    provide agreed support.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     PORTFOLIO
+===================================== -->
+
+<section class="section" id="portfolio">
+
+    <div class="container">
+
+        <div class="section-heading reveal">
+
+            <span class="eyebrow">OUR WORK</span>
+
+            <h2>Projects & <span class="highlight">Portfolio</span></h2>
+
+            <p>
+                A space to showcase our work,
+                creative capabilities and completed solutions.
+            </p>
+
+        </div>
+
+
+        <div class="portfolio-grid">
+
+            <div class="portfolio-card reveal">
+
+                <span class="portfolio-tag">WEB DEVELOPMENT</span>
+
+                <h3>Business Website Development</h3>
+
+                <p>
+                    Responsive websites and digital
+                    platforms for growing businesses.
+                </p>
+
+            </div>
+
+
+            <div class="portfolio-card reveal">
+
+                <span class="portfolio-tag">BRANDING</span>
+
+                <h3>Brand Identity & Design</h3>
+
+                <p>
+                    Visual branding, logo creation
+                    and professional design solutions.
+                </p>
+
+            </div>
+
+
+            <div class="portfolio-card reveal">
+
+                <span class="portfolio-tag">DIGITAL MARKETING</span>
+
+                <h3>Digital Growth Solutions</h3>
+
+                <p>
+                    Online presence, digital content
+                    and marketing solutions.
+                </p>
+
+            </div>
+
+        </div>
+
+        <p style="text-align:center;color:#AAB5C8;font-size:12px;margin-top:25px;">
+            Project categories shown above are service showcases.
+            Actual client projects and case studies will be added as completed.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     CALL TO ACTION
+===================================== -->
+
+<section class="cta">
+
+    <div class="container reveal">
+
+        <span class="eyebrow highlight">
+            LET'S BUILD SOMETHING MEANINGFUL
+        </span>
+
+        <h2>
+            Your Vision. Our Technology.
+            <span class="highlight">One Digital Future.</span>
+        </h2>
+
+        <p>
+            Have a business idea or digital project?
+            Let's discuss how we can help.
+        </p>
+
+        <a href="contact.html" class="btn btn-primary">
+            Get Your Project Started →
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     CONTACT
+===================================== -->
+
+<section class="section" id="contact">
+
+    <div class="container">
+
+        <div class="section-heading reveal">
+
+            <span class="eyebrow">CONTACT US</span>
+
+            <h2>Let's Talk About Your <span class="highlight">Project.</span></h2>
+
+            <p>
+                Tell us what you need.
+                We would be happy to discuss your requirements.
+            </p>
+
+        </div>
+
+
+        <div class="contact-grid">
+
+            <div class="contact-info reveal">
+
+                <h3>Let's Connect.</h3>
+
+                <p>
+                    Whether you need a website, software solution,
+                    digital marketing or branding, get in touch
+                    with our team.
+                </p>
+
+
+                <div class="contact-detail">
+
+                    <div class="contact-icon">📍</div>
+
+                    <div>
+                        <small>Our Location</small>
+                        <strong>Pileru, Andhra Pradesh, India</strong>
+                    </div>
+
+                </div>
+
+
+                <div class="contact-detail">
+
+                    <div class="contact-icon">📞</div>
+
+                    <div>
+                        <small>Call Us</small>
+                        <strong><a href="tel:+918328430736">+91 8328430736</a></strong>
+                    </div>
+
+                </div>
+
+
+                <div class="contact-detail">
+
+                    <div class="contact-icon">💬</div>
+
+                    <div>
+                        <small>WhatsApp</small>
+                        <strong><a href="tel:+918328430736">+91 8328430736</a></strong>
+                    </div>
+
+                </div>
+
+
+                <a href="https://wa.me/918328430736"
+                   target="_blank"
+                   rel="noopener"
+                   class="btn btn-primary"
+                   style="margin-top:15px;">
+                    Chat With Us on WhatsApp →
+                </a>
+
+            </div>
+
+
+            <div class="contact-form reveal">
+
+                <h3>Send Us an Enquiry</h3>
+
+                <form id="contactForm">
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+
+                            <label for="name">Full Name *</label>
+
+                            <input
+                                type="text"
+                                id="name"
+                                placeholder="Enter your name"
+                                maxlength="80"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="phone">Phone Number *</label>
+
+                            <input
+                                type="tel"
+                                id="phone"
+                                placeholder="Enter your phone number"
+                                maxlength="20"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="email">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Enter your email"
+                            maxlength="120"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="service">Select Service *</label>
+
+                        <select id="service" required>
+
+                            <option value="">Choose a service</option>
+
+                            <option>Web Development</option>
+
+                            <option>Software Solutions</option>
+
+                            <option>Digital Marketing</option>
+
+                            <option>Branding & Graphic Design</option>
+
+                            <option>Business Digital Solutions</option>
+
+                            <option>Mobile Application Solutions</option>
+
+                            <option>Other Requirements</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="message">Project Details *</label>
+
+                        <textarea
+                            id="message"
+                            placeholder="Tell us about your project..."
+                            maxlength="1500"
+                            required
+                        ></textarea>
+
+                    </div>
+
+
+                    <p style="color:#AAB5C8;font-size:11px;margin:0 0 14px;">By sending this enquiry, you choose to continue through WhatsApp. Read our <a href="privacy-policy.html" style="color:var(--teal);">Privacy Policy</a>.</p>
+
+                    <button type="submit" class="form-submit">
+                        Send Enquiry via WhatsApp →
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+</main>
+
+
+<!-- =====================================
+     FOOTER
+===================================== -->
+
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div class="footer-brand">
+
+                <h2>LUMARK</h2>
+
+                <p style="color:var(--teal);font-size:11px;letter-spacing:1px;">
+                    SOFTWARE SOLUTIONS & TECHNOLOGIES
+                </p>
+
+                <p>
+                    Building meaningful digital experiences
+                    through technology, creativity and innovation.
+                </p>
+
+                <p>
+                    Technology That Moves Business Forward.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Quick Links</h3>
+
+                <a href="#home">Home</a>
+
+                <a href="#about">About Us</a>
+
+                <a href="#services">Our Services</a>
+
+                <a href="#industries">Industries</a>
+
+                <a href="#portfolio">Portfolio</a>
+
+                <a href="faq.html">Frequently Asked Questions</a>
+                <a href="contact.html">Contact Us</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Contact Information</h3>
+
+                <a href="tel:+918328430736">+91 8328430736</a>
+
+                <a href="https://wa.me/918328430736"
+                   target="_blank"
+                   rel="noopener">WhatsApp Us</a>
+
+                <a href="contact.html">Pileru, Andhra Pradesh</a>
+
+            </div>
+
+            <div class="footer-column">
+                <h3>Legal</h3>
+                <a href="privacy-policy.html">Privacy Policy</a>
+                <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+                <a href="disclaimer.html">Disclaimer</a>
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © <span id="year"></span>
+                LUMARK SOFTWARE SOLUTIONS & TECHNOLOGIES.
+                All Rights Reserved.
+            </p>
+
+            <p>Designed with Purpose. Built with Technology.</p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- =====================================
+     FLOATING WHATSAPP
+===================================== -->
+
+<a href="https://wa.me/918328430736"
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener"
+   aria-label="Contact LUMARK on WhatsApp">
+
+    ☎
+
+</a>
+
+
+<!-- =====================================
+     JAVASCRIPT
+===================================== -->
+
+<script>
+
+// 01. MOBILE NAVIGATION
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", function() {
+
+    const isOpen = navLinks.classList.toggle("active");
+
+    menuToggle.textContent = isOpen ? "✕" : "☰";
+    menuToggle.setAttribute("aria-expanded", isOpen);
+
+});
+
+
+// CLOSE MOBILE MENU AFTER CLICKING LINK
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+
+    link.addEventListener("click", function() {
+
+        navLinks.classList.remove("active");
+
+        menuToggle.textContent = "☰";
+        menuToggle.setAttribute("aria-expanded", "false");
+
+    });
+
+});
+
+
+// 02. SCROLL REVEAL ANIMATION
+
+const revealElements = document.querySelectorAll(".reveal");
+
+if ("IntersectionObserver" in window) {
+
+    const observer = new IntersectionObserver((entries, observer) => {
+
+        entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+
+                entry.target.classList.add("visible");
+
+                observer.unobserve(entry.target);
+
+            }
+
+        });
+
+    }, {
+        threshold: 0.12
+    });
+
+    revealElements.forEach(element => {
+        observer.observe(element);
+    });
+
+} else {
+
+    revealElements.forEach(element => {
+        element.classList.add("visible");
+    });
+
+}
+
+
+// 03. CURRENT YEAR
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+
+// 04. WHATSAPP CONTACT FORM
+
+document.getElementById("contactForm").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const name = document.getElementById("name").value.trim();
+
+    const phone = document.getElementById("phone").value.trim();
+
+    const email = document.getElementById("email").value.trim();
+
+    const service = document.getElementById("service").value;
+
+    const message = document.getElementById("message").value.trim();
+
+
+    if (!name || !phone || !service || !message) {
+
+        alert("Please complete all required fields.");
+
+        return;
+
+    }
+
+
+    if (!/^[0-9+\-\s()]{7,20}$/.test(phone)) {
+
+        alert("Please enter a valid phone number.");
+
+        return;
+
+    }
+
+
+    const companyNumber = "918328430736";
+
+
+    const whatsappMessage =
+
+        "NEW PROJECT ENQUIRY\n" +
+
+        "LUMARK SOFTWARE SOLUTIONS & TECHNOLOGIES\n\n" +
+
+        "Name: " + name + "\n" +
+
+        "Phone: " + phone + "\n" +
+
+        "Email: " + (email || "Not provided") + "\n" +
+
+        "Service: " + service + "\n\n" +
+
+        "Project Details:\n" + message;
+
+
+    const whatsappURL =
+
+        "https://wa.me/" + companyNumber +
+
+        "?text=" + encodeURIComponent(whatsappMessage);
+
+
+    const whatsappWindow = window.open(whatsappURL, "_blank", "noopener,noreferrer");
+    if (!whatsappWindow) {
+        window.location.href = whatsappURL;
+    }
+
+});
+
+</script>
+
+</body>
+</html>
